@@ -140,3 +140,11 @@ button:active {
   color: #777;
   font-size: 0.9rem;
 }
+
+.article-card button:first-of-type {
+  background: #ff5a5a;
+}
+
+.article-card button:first-of-type:hover {
+  background: #e04848;
+}
